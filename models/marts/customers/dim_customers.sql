@@ -1,10 +1,10 @@
 with customers as (
-    select * from {{ref('std_jaffle_shop__customers')}}
+    select * from {{ref('stg_jaffle_shop__customers')}}
 ),
 
 orders as (
 
-    select * from {{ref('std_jaffle_shop__orders')}}
+    select * from {{ref('fct_orders')}}
 ),
 
 customer_orders as (
